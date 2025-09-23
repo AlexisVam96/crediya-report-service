@@ -35,9 +35,9 @@ public class CorsConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("Crediya User Service API")
+                        .title("Crediya Report Service API")
                         .version("1.0.0")
-                        .description("API documentation for Crediya User Service"))
+                        .description("API documentation for Crediya Report Service"))
                 .addSecurityItem(new SecurityRequirement().addList("Bearer Authentication"))
                 .components(new io.swagger.v3.oas.models.Components()
                         .addSecuritySchemes("Bearer Authentication",
